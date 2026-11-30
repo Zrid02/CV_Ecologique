@@ -70,7 +70,7 @@ export default function Page() {
       )}
 
       <section aria-labelledby="interets">
-        <h2 id="interets">Centres d'intérêt</h2>
+        <h2 id="interets">Centres d'interet</h2>
         <ul>
           {cv.interests.map((interest) => (
             <li key={interest}>{interest}</li>
