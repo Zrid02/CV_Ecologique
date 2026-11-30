@@ -10,8 +10,8 @@ export const cv = {
     "Sérieux, dynamique, motivé pour développer mes compétences et évoluer professionnellement.",
   education: [
     {
-      title: "BUT 3 — Informatique",
-      school: "IUT — Lens",
+      title: "BUT 3 - Informatique",
+      school: "IUT de Lens",
       period: "2024 — 2027",
     },
   ],
@@ -23,6 +23,20 @@ export const cv = {
       description:
         "Crée une application web en groupe qui permet de gérer les stages dans l'entreprise, utilisation de React en Front, Nest.js en Back, PostgresSQL en BD et Docker en Contenerisation.",
     },
+    {
+      role: "Guide",
+      company: "IUT de Lens",
+      period: "2024 — 2026",
+      description:
+        "Accompagner les étudiants dans la visite de l'IUT, Répondre aux questions des étudiants et de leurs parents",
+    },
+    {
+      role: "Agent logistique",
+      company: "Uplog sur Delta 3",
+      period: "2024 — 2025",
+      description:
+        "Rangement de colis en fonction de leur code, Chargement de colis dans les camions",
+    },
   ],
 
   skills: [
@@ -32,7 +46,7 @@ export const cv = {
     {
       name: "Projet SoloDLE",
       description:
-        "Trouver le personnage de Solo Leveling (inspire du manga et du jeu Wordle)",
+        "Trouver le personnage de Solo Leveling (inspire du manga Solo Leveling et du jeu Wordle)",
       url: "https://zrid02.github.io/SoloDle/",
     },
   ],
