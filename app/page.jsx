@@ -77,6 +77,10 @@ export default function Page() {
           ))}
         </ul>
       </section>
+
+      <footer>
+        <small>© {new Date().getFullYear()} {cv.name}. Tous droits réservés.</small>
+      </footer>
     </main>
   );
 }
