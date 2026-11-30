@@ -49,6 +49,11 @@ export const cv = {
         "Trouver le personnage de Solo Leveling (inspire du manga Solo Leveling et du jeu Wordle)",
       url: "https://zrid02.github.io/SoloDle/",
     },
+    {
+      name: "Projet Portfolio",
+      description: "Portfolio pour présenter mes projets et mon CV",
+      url: "https://zrid02.github.io/Portfolio/",
+    },
   ],
   interests: ["Basketball, Musique, Manga"],
 };
