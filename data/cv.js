@@ -36,4 +36,5 @@ export const cv = {
       url: "https://zrid02.github.io/SoloDle/",
     },
   ],
+  interests: ["À compléter : un ou deux centres d'intérêt"],
 };

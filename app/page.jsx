@@ -68,6 +68,15 @@ export default function Page() {
           ))}
         </section>
       )}
+
+      <section aria-labelledby="interets">
+        <h2 id="interets">Centres d'intérêt</h2>
+        <ul>
+          {cv.interests.map((interest) => (
+            <li key={interest}>{interest}</li>
+          ))}
+        </ul>
+      </section>
     </main>
   );
 }
